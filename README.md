@@ -34,4 +34,4 @@ Berikut adalah tampilan antarmuka dari aplikasi Profilify:
 - `screenshots/` : Berisi *screenshot* aplikasi untuk dokumentasi.
 
 ---
-*Dibuat oleh: [Adelia] | Kelas: 12/XII-RPL*
+*Dibuat oleh: Adelia | Kelas: 12/XII-RPL*
