@@ -34,7 +34,5 @@ Berikut adalah dokumentasi visual dari aplikasi Profilify. Semua gambar tersimpa
 | :---: | :---: |
 | <img src="https://raw.githubusercontent.com/keyrasadana/Profilify/main/screenshots/Home.jpg" width="300" /> | <img src="https://raw.githubusercontent.com/keyrasadana/Profilify/main/screenshots/Edit%20Profile.jpg" width="300" /> |
 
-> **Catatan:** Jika gambar tidak muncul, pastikan nama file di folder `screenshots` sudah sama persis dengan yang ada di kode di atas (termasuk huruf besar/kecil dan spasinya).
-
 ---
 *Dibuat oleh: Adelia | Kelas: 12/XII-RPL*
