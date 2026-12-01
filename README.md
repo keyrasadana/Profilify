@@ -26,13 +26,13 @@ Berikut adalah dokumentasi visual dari aplikasi Profilify. Semua gambar tersimpa
 
 | Login | Register |
 | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/keyrasadana/Profilify/main/screenshots/Login.jpg" width="300" /> | <img src="https://raw.githubusercontent.com/keyrasadana/Profilify/main/screenshots/Register.jpg" width="300" /> |
+| <img src="https://raw.githubusercontent.com/keyrasadana/Profilify/main/screenshots/Login.jpeg" width="300" /> | <img src="https://raw.githubusercontent.com/keyrasadana/Profilify/main/screenshots/Register.jpeg" width="300" /> |
 
 ### Halaman Setelah Login
 
 | Home | Edit Profile |
 | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/keyrasadana/Profilify/main/screenshots/Home.jpg" width="300" /> | <img src="https://raw.githubusercontent.com/keyrasadana/Profilify/main/screenshots/Edit%20Profile.jpg" width="300" /> |
+| <img src="https://raw.githubusercontent.com/keyrasadana/Profilify/main/screenshots/Home.jpeg" width="300" /> | <img src="https://raw.githubusercontent.com/keyrasadana/Profilify/main/screenshots/Edit%20Profile.jpeg" width="300" /> |
 
 ---
 *Dibuat oleh: Adelia | Kelas: 12/XII-RPL*
